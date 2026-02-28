@@ -1,0 +1,6 @@
+*.data
+*.data.old
+*.o
+*.so
+results/
+.DS_Store
